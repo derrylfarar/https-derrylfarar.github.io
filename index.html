@@ -1,0 +1,127 @@
+<html lang="en"><head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>RV Tools &amp; Supplies — Home</title>
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <meta name="description" content="Quality tools and supplies for recreational vehicles, camping, and overlanding.">
+  <link rel="icon" href="data:;base64,iVBORw0KGgo="> 
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="logo" href="#">RV Tools &amp; Supplies</a>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-inner">
+        <h1>Quality Tools for Your RV Adventures</h1>
+        <p>Durable supplies, reliable repairs, and gear made for life on the road.</p>
+        <p><a class="btn-primary" href="#products">Shop Now</a></p>
+      </div>
+    </section>
+
+    <section id="products" class="container products">
+      <h2>Featured Products</h2>
+      <div class="grid">
+        <article class="card">
+          <img src="https://via.placeholder.com/400x260?text=Multitool" alt="RV Multitool">
+          <h3>All-in-One RV Multitool</h3>
+          <p class="price">$39.99</p>
+          <p class="desc">Compact multitool engineered for RV repairs and campsite tasks.</p>
+          <p><a class="btn-outline" href="#">View</a></p>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/400x260?text=Hose+Kit" alt="Water Hose Kit">
+          <h3>Drinking Water Hose Kit</h3>
+          <p class="price">$24.50</p>
+          <p class="desc">Food-grade hose and fittings for safe potable connections.</p>
+          <p><a class="btn-outline" href="#">View</a></p>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/400x260?text=Battery+Charger" alt="Battery Charger">
+          <h3>12V Smart Battery Charger</h3>
+          <p class="price">$69.00</p>
+          <p class="desc">Automatic charging with multiple protection modes for service batteries.</p>
+          <p><a class="btn-outline" href="#">View</a></p>
+        </article>
+
+        <article class="card">
+          <img src="https://via.placeholder.com/400x260?text=Leveling+Blocks" alt="Leveling Blocks">
+          <h3>Durable Leveling Blocks</h3>
+          <p class="price">$18.99</p>
+          <p class="desc">Stackable, non-slip blocks to level your RV on any terrain.</p>
+          <p><a class="btn-outline" href="#">View</a></p>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="container about">
+      <h2>About Us</h2>
+      <p>We provide practical, well-tested tools and supplies to keep your RV running and comfortable. Our selection focuses on durability, weight, and value for people who live and travel on the road.</p>
+    </section>
+
+    <section id="contact" class="container contact">
+      <h2>Contact</h2>
+      <p>Questions? Email us at <a href="mailto:hello@rvtools.example">hello@rvtools.example</a> or follow us on social.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© 2026 RV Tools &amp; Supplies. Built with care for the road.</p>
+    </div>
+  </footer>
+
+<!-- Code injected by live-server -->
+<script>
+	// <![CDATA[  <-- For SVG support
+	if ('WebSocket' in window) {
+		(function () {
+			function refreshCSS() {
+				var sheets = [].slice.call(document.getElementsByTagName("link"));
+				var head = document.getElementsByTagName("head")[0];
+				for (var i = 0; i < sheets.length; ++i) {
+					var elem = sheets[i];
+					var parent = elem.parentElement || head;
+					parent.removeChild(elem);
+					var rel = elem.rel;
+					if (elem.href && typeof rel != "string" || rel.length == 0 || rel.toLowerCase() == "stylesheet") {
+						var url = elem.href.replace(/(&|\?)_cacheOverride=\d+/, '');
+						elem.href = url + (url.indexOf('?') >= 0 ? '&' : '?') + '_cacheOverride=' + (new Date().valueOf());
+					}
+					parent.appendChild(elem);
+				}
+			}
+			var protocol = window.location.protocol === 'http:' ? 'ws://' : 'wss://';
+			var address = protocol + window.location.host + window.location.pathname + '/ws';
+			var socket = new WebSocket(address);
+			socket.onmessage = function (msg) {
+				if (msg.data == 'reload') window.location.reload();
+				else if (msg.data == 'refreshcss') refreshCSS();
+			};
+			if (sessionStorage && !sessionStorage.getItem('IsThisFirstTime_Log_From_LiveServer')) {
+				console.log('Live reload enabled.');
+				sessionStorage.setItem('IsThisFirstTime_Log_From_LiveServer', true);
+			}
+		})();
+	}
+	else {
+		console.error('Upgrade your browser. This Browser is NOT supported WebSocket for Live-Reloading.');
+	}
+	// ]]>
+</script>
+
+
+</body></html>
